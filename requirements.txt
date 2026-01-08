@@ -1,0 +1,4 @@
+aiogram
+gTTS
+speech_recognition
+pydub
